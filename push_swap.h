@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idsincer <idsincer@student.42istanbul.c    +#+  +:+       +#+        */
+/*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 00:10:45 by idsincer          #+#    #+#             */
-/*   Updated: 2026/10/18 17:28:15 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 19:31:42 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,7 @@
 
 # include <stdlib.h>
 # include <unistd.h>
+# include <limits.h>
 
 typedef struct s_node
 {
@@ -30,16 +31,19 @@ typedef struct s_stack
 	int				size;
 } t_stack;
 
-void	sa(t_stack *a, char flag);
-void	sb(t_stack *b, char flag);
-void	ss(t_stack *a, t_stack *b);
-void	pa(t_stack *a, t_stack *b);
-void	pb(t_stack *a, t_stack *b);
-void	ra(t_stack *a, char flag);
-void	rb(t_stack *a, char flag);
-void	rr(t_stack *a, t_stack *b);
-void	rra(t_stack *a);
-void	rrb(t_stack *b);
-void	rrr(t_stack *a, t_stack *b);
+typedef enum e_strategy
+{
+	SIMPLE,
+	MEDIUM,
+	COMPLEX,
+	ADAPTIVE
+}	t_strategy;
+
+typedef struct s_options
+{
+	t_strategy	strategy;
+	int			bench;
+	double		disorder;
+}	t_options;
 
 #endif
