@@ -6,13 +6,13 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:54:34 by idsincer          #+#    #+#             */
-/*   Updated: 2026/11/22 19:49:15 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:03:25 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void rr(t_stack *stack)
+static void	rr(t_stack *stack)
 {
 	t_node	*last;
 
@@ -26,18 +26,21 @@ static void rr(t_stack *stack)
 	last->prev = NULL;
 	stack->top = last;
 }
+
 void	rra(t_stack *a, char flag)
 {
 	rr(a);
 	if (flag == 0)
 		write(1, "rra\n", 4);
 }
+
 void	rrb(t_stack *b, char flag)
 {
 	rr(b);
 	if (flag == 0)
 		write(1, "rrb\n", 4);
 }
+
 void	rrr(t_stack *a, t_stack *b)
 {
 	rra(a, 1);

@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 19:41:43 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 19:41:59 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:02:49 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,4 +46,3 @@ int	main(int argc, char **argv)
 	free_stack(&b);
 	return (0);
 }
- 

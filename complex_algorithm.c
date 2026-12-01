@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:51:18 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 20:55:59 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:03:13 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,6 +39,7 @@ static int	partition_a(t_stack *a, t_stack *b, int len, int bit)
 	}
 	return (pushed);
 }
+
 static int	partition_b(t_stack *a, t_stack *b, int len, int bit)
 {
 	int	pushed;
@@ -66,6 +67,7 @@ static int	partition_b(t_stack *a, t_stack *b, int len, int bit)
 	}
 	return (pushed);
 }
+
 static void	sort_a(t_stack *a, t_stack *b, int len, int bit)
 {
 	int	ones;
@@ -114,6 +116,7 @@ static void	sort_b(t_stack *a, t_stack *b, int len, int bit)
 	sort_a(a, b, ones, bit - 1);
 	sort_b(a, b, len - ones, bit - 1);
 }
+
 void	msd_radix_sort(t_stack *a, t_stack *b)
 {
 	int	bit;

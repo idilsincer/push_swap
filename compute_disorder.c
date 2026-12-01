@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 19:59:36 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 17:30:01 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:02:02 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,5 @@ double	compute_disorder(t_stack *a)
 		}
 		current = current->next;
 	}
-	return mistakes / total_pairs;
+	return (mistakes / total_pairs);
 }

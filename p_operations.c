@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:45:16 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 19:02:57 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:01:25 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,11 +35,13 @@ static int	p(t_stack *src, t_stack *dest)
 	src->size++;
 	return (1);
 }
+
 void	pa(t_stack *a, t_stack *b)
 {
 	if (p(a, b))
 		write(1, "pa\n", 3);
 }
+
 void	pb(t_stack *a, t_stack *b)
 {
 	if (p(b, a))
