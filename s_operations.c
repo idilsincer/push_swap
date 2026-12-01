@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   s_operations.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idsincer <idsincer@student.42istanbul.c    +#+  +:+       +#+        */
+/*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:02:46 by idsincer          #+#    #+#             */
-/*   Updated: 2026/10/18 16:48:42 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 20:47:36 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,10 +21,13 @@ static void	swap(t_stack *stack)
 	if (!stack || stack->size < 2)
 		return ;
 	first = stack->top;
-	second = stack->top->next;
+	second = first->next;
 	tmp = first->value;
 	first->value = second->value;
 	second->value = tmp;
+	tmp = first->rank;
+	first->rank = second->rank;
+	second->rank = tmp;
 }
 void	sa(t_stack *a, char flag)
 {

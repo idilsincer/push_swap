@@ -7,7 +7,8 @@ CFLAGS = -Wall -Wextra -Werror
 SRCS = push_swap.c adaptive_algorithm.c complex_algorithm.c \
 	compute_disorder.c medium_algorithm.c p_operations.c \
 	push_swap.c r_operations.c rr_operations.c \
-	s_operations.c simple_algorithm.c
+	s_operations.c simple_algorithm.c rank_utils.c \
+	complex_units.c
 
 BONUS_SRCS = bonus/checker_bonus.c \
              bonus/execute_bonus.c \
