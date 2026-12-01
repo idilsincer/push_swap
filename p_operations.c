@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:45:16 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:01:25 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:32:54 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ static int	p(t_stack *src, t_stack *dest)
 	t_node	*first;
 
 	if (!src || !dest || dest->size == 0)
-		return ;
+		return (0);
 	first = dest->top;
 	dest->top = first->next;
 	if (dest->top)
@@ -36,14 +36,14 @@ static int	p(t_stack *src, t_stack *dest)
 	return (1);
 }
 
-void	pa(t_stack *a, t_stack *b)
+void	pa(t_stack *a, t_stack *b, int print)
 {
-	if (p(a, b))
+	if (p(a, b) && print)
 		write(1, "pa\n", 3);
 }
 
-void	pb(t_stack *a, t_stack *b)
+void	pb(t_stack *a, t_stack *b, int print)
 {
-	if (p(b, a))
+	if (p(b, a) && print)
 		write(1, "pb\n", 3);
 }

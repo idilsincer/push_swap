@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 00:10:45 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:00:26 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:36:37 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,5 +46,23 @@ typedef struct s_options
 	int			bench;
 	double		disorder;
 }	t_options;
+
+
+void	selection_sort(t_stack *a, t_stack *b);
+void	k_sort(t_stack *a, t_stack *b);
+void	msd_radix_sort(t_stack *a, t_stack *b);
+void	adaptive_algorithm(t_stack *a, t_stack *b);
+double	compute_disorder(t_stack *a);
+void	sa(t_stack *a, int print);
+void	sb(t_stack *b, int print);
+void	ss(t_stack *a, t_stack *b, int print);
+void	pa(t_stack *a, t_stack *b, int print);
+void	pb(t_stack *a, t_stack *b, int print);
+void	ra(t_stack *a, int print);
+void	rb(t_stack *b, int print);
+void	rr(t_stack *a, t_stack *b, int print);
+void	rra(t_stack *a, int print);
+void	rrb(t_stack *b, int print);
+void	rrr(t_stack *a, t_stack *b, int print);
 
 #endif

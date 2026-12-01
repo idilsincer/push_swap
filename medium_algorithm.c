@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:59:43 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 20:59:50 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:35:35 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,7 +89,7 @@ static void	k_sort_to_a(t_stack *a, t_stack *b)
 	}
 }
 
-void	medium_algorithm(t_stack *a, t_stack *b)
+void	k_sort(t_stack *a, t_stack *b)
 {
 	int	range;
 

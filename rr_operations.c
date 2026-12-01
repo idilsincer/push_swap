@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:54:34 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:03:25 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:32:20 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,23 +27,23 @@ static void	rr(t_stack *stack)
 	stack->top = last;
 }
 
-void	rra(t_stack *a, char flag)
+void	rra(t_stack *a, int print)
 {
 	rr(a);
-	if (flag == 0)
+	if (print)
 		write(1, "rra\n", 4);
 }
 
-void	rrb(t_stack *b, char flag)
+void	rrb(t_stack *b, int print)
 {
 	rr(b);
-	if (flag == 0)
+	if (print)
 		write(1, "rrb\n", 4);
 }
 
 void	rrr(t_stack *a, t_stack *b)
 {
-	rra(a, 1);
-	rrb(b, 1);
+	rra(a, 0);
+	rrb(b, 0);
 	write(1, "rrr\n", 4);
 }

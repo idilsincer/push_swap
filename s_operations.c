@@ -6,7 +6,7 @@
 /*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:02:46 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:01:17 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/01 21:31:33 by idsincer         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,23 +30,23 @@ static void	swap(t_stack *stack)
 	second->rank = tmp;
 }
 
-void	sa(t_stack *a, char flag)
+void	sa(t_stack *a, int print)
 {
 	swap(a);
-	if (flag == 0)
+	if (print)
 		write(1, "sa\n", 3);
 }
 
-void	sb(t_stack *b, char flag)
+void	sb(t_stack *b, int print)
 {
 	swap(b);
-	if (flag == 0)
+	if (print)
 		write(1, "sb\n", 3);
 }
 
 void	ss(t_stack *a, t_stack *b)
 {
-	sa(a, 1);
-	sb(b, 1);
+	sa(a, 0);
+	sb(b, 0);
 	write(1, "ss\n", 3);
 }
