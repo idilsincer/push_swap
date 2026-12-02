@@ -56,7 +56,7 @@ static void	bring_to_top(t_stack *a, int position)
 	{
 		while (i < position)
 		{
-			ra(a);
+			ra(a, 1);
 			i++;
 		}
 	}
@@ -64,7 +64,7 @@ static void	bring_to_top(t_stack *a, int position)
 	{
 		while (i < a->size - position)
 		{
-			rra(a);
+			rra(a, 1);
 			i++;
 		}
 	}
@@ -82,8 +82,8 @@ void	selection_sort(t_stack *a, t_stack *b)
 		smallest = find_smallest(a);
 		position = get_position(a, smallest);
 		bring_to_top(a, position);
-		pb(a, b);
+		pb(a, b, 1);
 	}
 	while (b->size > 0)
-		pa(a, b);
+		pa(a, b, 1);
 }

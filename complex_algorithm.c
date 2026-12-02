@@ -12,6 +12,8 @@
 
 #include "push_swap.h"
 
+static void	sort_b(t_stack *a, t_stack *b, int len, int bit);
+
 static int	partition_a(t_stack *a, t_stack *b, int len, int bit)
 {
 	int	pushed;

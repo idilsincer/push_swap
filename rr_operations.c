@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   rr_operations.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
+/*   By: otasar <otasar@student.42.tr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:54:34 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:32:20 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/02 21:29:09 by otasar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void	rr(t_stack *stack)
+static void	reverse(t_stack *stack)
 {
 	t_node	*last;
 
@@ -29,21 +29,28 @@ static void	rr(t_stack *stack)
 
 void	rra(t_stack *a, int print)
 {
-	rr(a);
+	reverse(a);
+	if (a->counts)
+		a->counts[OP_RRA]++;
 	if (print)
 		write(1, "rra\n", 4);
 }
 
 void	rrb(t_stack *b, int print)
 {
-	rr(b);
+	reverse(b);
+	if (b->counts)
+		b->counts[OP_RRB]++;
 	if (print)
 		write(1, "rrb\n", 4);
 }
 
-void	rrr(t_stack *a, t_stack *b)
+void	rrr(t_stack *a, t_stack *b, int print)
 {
-	rra(a, 0);
-	rrb(b, 0);
-	write(1, "rrr\n", 4);
+	reverse(a);
+	reverse(b);
+	if (a->counts)
+		a->counts[OP_RRR]++;
+	if (print)
+		write(1, "rrr\n", 4);
 }

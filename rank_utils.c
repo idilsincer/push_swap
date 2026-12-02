@@ -3,14 +3,12 @@
 /*                                                        :::      ::::::::   */
 /*   rank_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
+/*   By: otasar <otasar@student.42.tr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 20:50:11 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 20:50:34 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/02 21:35:56 by otasar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "push_swap.h"
 
 #include "push_swap.h"
 

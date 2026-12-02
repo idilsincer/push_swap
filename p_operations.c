@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   p_operations.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
+/*   By: otasar <otasar@student.42.tr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:45:16 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:32:54 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/02 21:29:25 by otasar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,12 +38,20 @@ static int	p(t_stack *src, t_stack *dest)
 
 void	pa(t_stack *a, t_stack *b, int print)
 {
-	if (p(a, b) && print)
+	if (!p(a, b))
+		return ;
+	if (a->counts)
+		a->counts[OP_PA]++;
+	if (print)
 		write(1, "pa\n", 3);
 }
 
 void	pb(t_stack *a, t_stack *b, int print)
 {
-	if (p(b, a) && print)
+	if (!p(b, a))
+		return ;
+	if (a->counts)
+		a->counts[OP_PB]++;
+	if (print)
 		write(1, "pb\n", 3);
 }

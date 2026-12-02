@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   compute_disorder.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idsincer < idsincer@student.42istanbul.    +#+  +:+       +#+        */
+/*   By: otasar <otasar@student.42.tr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 19:59:36 by idsincer          #+#    #+#             */
-/*   Updated: 2026/12/01 21:02:02 by idsincer         ###   ########.fr       */
+/*   Updated: 2026/12/02 21:52:48 by otasar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,5 @@ double	compute_disorder(t_stack *a)
 		}
 		current = current->next;
 	}
-	return (mistakes / total_pairs);
+	return ((double)mistakes / total_pairs);
 }
