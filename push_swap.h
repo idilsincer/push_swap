@@ -97,5 +97,6 @@ void	init_options(t_options *opt);
 int		read_number(char *s, int *out);
 int		parse_args(int argc, char **argv, t_stack *a, t_options *opt);
 void	print_bench(t_options *opt);
+void	small_sort(t_stack *a, t_stack *b);
 
 #endif

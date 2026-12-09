@@ -87,6 +87,8 @@ void	sort_stack(t_stack *a, t_stack *b, t_options *opt)
 		k_sort(a, b);
 	else if (opt->strategy == COMPLEX)
 		msd_radix_sort(a, b);
+	else if (a->size <= 5)
+		small_sort(a, b);
 	else
 		adaptive_algorithm(a, b);
 }

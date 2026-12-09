@@ -6,7 +6,8 @@ CFLAGS = -Wall -Wextra -Werror
 SRCS = push_swap.c s_operations.c r_operations.c rr_operations.c \
 	p_operations.c simple_algorithm.c medium_algorithm.c \
 	complex_algorithm.c complex_utils.c adaptive_algorithm.c \
-	compute_disorder.c rank_utils.c stack.c parse.c bench.c
+	compute_disorder.c rank_utils.c stack.c parse.c bench.c \
+	small_sort.c
 
 OBJS = $(SRCS:.c=.o)
 

@@ -74,6 +74,8 @@ Disorder is calculated by dividing the number of inverted pairs by the total num
 | 0.2 ≤ D < 0.5 | K-sort | O(n√n) |
 | 0.5 ≤ D ≤ 1 | Binary Radix Sort | O(n log n) |
 
+For 5 or fewer numbers, a small sort is used instead: the smallest values are pushed to stack B, the last three are sorted with at most 2 operations, and B is pushed back. This keeps 3 numbers within 2 operations and 5 numbers within 11.
+
 The purpose of this strategy is to select an appropriate sorting method based on the characteristics of the input rather than relying on a single algorithm for every case.
 
 ## Instructions
