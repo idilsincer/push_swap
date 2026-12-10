@@ -167,6 +167,7 @@ In case of invalid input, the program prints `Error` to standard error.
 - [Reddit — Big O Notation Comparison of O(n²) Algorithms](https://www.reddit.com/r/learnprogramming/comments/3gxjs8/big_o_notation_comparison_of_on2_algorithms/)
 - [Stack Overflow — Algorithm to Generate a Nearly Sorted or K-sorted List](https://stackoverflow.com/questions/19825758/algorithm-to-generate-a-nearly-sorted-or-k-sorted-list)
 - [GitHub — K-sort Implementation for push_swap](https://github.com/AzerSD/ksort-push_swap/blob/master/src/sort.c)
+- [Princeton University Binary Quick Sort](https://www.cs.princeton.edu/courses/archive/spr09/cos226/handouts/Algs3Ch10.pdf#page=7)
 
 ### How AI Was Used
 
